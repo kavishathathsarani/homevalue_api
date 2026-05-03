@@ -8,7 +8,7 @@ app = FastAPI(
     version="1.0"
 )
 
-# ✅ Fix CORS — allow your React dev server
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[

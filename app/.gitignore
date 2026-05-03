@@ -1,6 +1,45 @@
-venv/
+# Python cache
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables
 .env
-.idea/
+
+# IDE / Editor
 .vscode/
+.idea/
+
+
+.DS_Store
+Thumbs.db
+
+
+*.log
+
+
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# Specific model file (extra safety)
+gradient_boosting_model.pkl
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Coverage reports
+.coverage
+htmlcov/
